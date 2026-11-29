@@ -1,0 +1,13 @@
+model,threads,test,tokens,tokens_per_second,stddev_tps,mean_latency_ms,peak_run_rss_mib,mean_run_cpu_percent,run_wall_seconds
+qwen2.5-0.5b-instruct-q4_k_m.gguf,1,prompt,128,53.024881,2.686261,2418.19059,572.18,99.37,24.709
+qwen2.5-0.5b-instruct-q4_k_m.gguf,1,generation,64,13.45355,0.281052,4758.509927,572.18,99.37,24.709
+qwen2.5-0.5b-instruct-q4_k_m.gguf,2,prompt,128,91.84942,11.758788,1410.167941,572.51,195.68,14.376
+qwen2.5-0.5b-instruct-q4_k_m.gguf,2,generation,64,23.363559,0.25733,2739.52902,572.51,195.68,14.376
+qwen2.5-0.5b-instruct-q4_k_m.gguf,4,prompt,128,100.957715,1.380243,1268.015928,573.21,350.61,16.549
+qwen2.5-0.5b-instruct-q4_k_m.gguf,4,generation,64,19.530589,3.245842,3334.733408,573.21,350.61,16.549
+qwen2.5-0.5b-instruct-q8_0.gguf,1,prompt,128,56.860574,2.512755,2254.130883,719.57,99.36,24.104
+qwen2.5-0.5b-instruct-q8_0.gguf,1,generation,64,13.267893,0.17971,4824.265518,719.57,99.36,24.104
+qwen2.5-0.5b-instruct-q8_0.gguf,2,prompt,128,102.790683,7.263883,1249.585555,719.57,195.29,14.48
+qwen2.5-0.5b-instruct-q8_0.gguf,2,generation,64,21.779349,0.721971,2940.753206,719.57,195.29,14.48
+qwen2.5-0.5b-instruct-q8_0.gguf,4,prompt,128,91.846231,18.585833,1432.765859,719.68,364.23,13.607
+qwen2.5-0.5b-instruct-q8_0.gguf,4,generation,64,25.737365,0.706325,2487.923623,719.68,364.23,13.607

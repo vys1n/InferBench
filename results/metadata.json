@@ -1,0 +1,23 @@
+{
+  "platform": "Linux-7.2.3-arch1-3-x86_64-with-glibc2.44",
+  "cpu": "",
+  "logical_cores": 4,
+  "physical_cores": 2,
+  "ram_gib": 19.336688995361328,
+  "arguments": {
+    "bench": "./llama.cpp/build/bin/llama-bench",
+    "models": [
+      "models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "models/qwen2.5-0.5b-instruct-q8_0.gguf"
+    ],
+    "threads": [
+      1,
+      2,
+      4
+    ],
+    "prompt": 128,
+    "tokens": 64,
+    "repeats": 3,
+    "out": "results"
+  }
+}
